@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-05-04T08:31:46 IST" name="Suite" finished-at="2024-05-04T08:32:07 IST" duration-ms="20779">
+    <groups>
+    </groups>
+    <test started-at="2024-05-04T08:31:46 IST" name="Test" finished-at="2024-05-04T08:32:07 IST" duration-ms="20779">
+      <class name="ApnaTestNG.Parameterization">
+        <test-method signature="Eroomrent(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:ApnaTestNG.Parameterization@3d6f0054]" started-at="2024-05-04T08:31:46 IST" name="Eroomrent" finished-at="2024-05-04T08:32:07 IST" duration-ms="20734" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[https://www.eroomrent.in/ownerlogin.php]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[gaganpreetkaur190994@gmail.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[AGAMSINGH]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Eroomrent -->
+      </class> <!-- ApnaTestNG.Parameterization -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<test name="Test">
+		<classes>
+			<class name="TestNG_Convert_XML.LaunchUrl">
+				<methods>
+					<include name="launchURL" />
+					<exclude name="validlaunchURL" />
+				</methods>
+			</class>
+			<class name="TestNG_Convert_XML.LoginPage">
+				<methods>
+					<include name="loginpage" />
+					<exclude name="vaildloginpage" />
+				</methods>
+			</class>
+			<class name="TestNG_Convert_XML.HomePage">
+				<methods>
+					<include name="homepage" />
+					<include name="validhomepage" />
+				</methods>
+			</class>
+			<class name="TestNG_Convert_XML.LogOutPage">
+				<methods>
+					<exclude name="logOutpage" />
+					<include name="validlogOutpage" />
+				</methods>
+			</class>
+		</classes>
+	</test> <!-- Test -->
+</suite> <!-- Suite -->

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [ParameterSuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <parameter name="password" value="AGAMSINGH"/>
+    <parameter name="email" value="gaganpreetkaur190994@gmail.com"/>
+    <classes>
+      <class name="ParametersProgram.ParametersClass">
+        <methods>
+          <include name="ParameterData" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- ParametersProgram.ParametersClass -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [ParameterSuite] -->

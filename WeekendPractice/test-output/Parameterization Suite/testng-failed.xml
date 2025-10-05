@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Parameterization Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Parameterization Test(failed)">
+    <parameter name="password" value="AGAMSINGH"/>
+    <parameter name="url" value="https://www.eroomrent.in/ownerlogin.php"/>
+    <parameter name="email" value="gaganpreetkaur190994@gmail.com"/>
+    <classes>
+      <class name="Parameterization_using.Parameterization_Data">
+        <methods>
+          <include name="perameterData"/>
+        </methods>
+      </class> <!-- Parameterization_using.Parameterization_Data -->
+    </classes>
+  </test> <!-- Parameterization Test(failed) -->
+</suite> <!-- Failed suite [Parameterization Suite] -->

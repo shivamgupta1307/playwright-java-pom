@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-06-04T12:34:59 IST" name="Suite" finished-at="2024-06-04T12:34:59 IST" duration-ms="82">
+    <groups>
+      <group name="regression">
+        <method signature="GroupsTestng.testcase3()[pri:0, instance:Bhawarkua_TestNG.GroupsTestng@fba92d3]" name="testcase3" class="Bhawarkua_TestNG.GroupsTestng"/>
+        <method signature="GroupsTestng.testcase5()[pri:0, instance:Bhawarkua_TestNG.GroupsTestng@fba92d3]" name="testcase5" class="Bhawarkua_TestNG.GroupsTestng"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="GroupsTestng.testcase1()[pri:0, instance:Bhawarkua_TestNG.GroupsTestng@fba92d3]" name="testcase1" class="Bhawarkua_TestNG.GroupsTestng"/>
+        <method signature="GroupsTestng.testcase2()[pri:0, instance:Bhawarkua_TestNG.GroupsTestng@fba92d3]" name="testcase2" class="Bhawarkua_TestNG.GroupsTestng"/>
+        <method signature="GroupsTestng.testcase3()[pri:0, instance:Bhawarkua_TestNG.GroupsTestng@fba92d3]" name="testcase3" class="Bhawarkua_TestNG.GroupsTestng"/>
+      </group> <!-- smoke -->
+      <group name="sanity">
+        <method signature="GroupsTestng.testcase2()[pri:0, instance:Bhawarkua_TestNG.GroupsTestng@fba92d3]" name="testcase2" class="Bhawarkua_TestNG.GroupsTestng"/>
+        <method signature="GroupsTestng.testcase3()[pri:0, instance:Bhawarkua_TestNG.GroupsTestng@fba92d3]" name="testcase3" class="Bhawarkua_TestNG.GroupsTestng"/>
+        <method signature="GroupsTestng.testcase4()[pri:0, instance:Bhawarkua_TestNG.GroupsTestng@fba92d3]" name="testcase4" class="Bhawarkua_TestNG.GroupsTestng"/>
+      </group> <!-- sanity -->
+      <group name="CompletedClassLavalTest">
+        <method signature="GroupsTestng.testcase1()[pri:0, instance:Bhawarkua_TestNG.GroupsTestng@fba92d3]" name="testcase1" class="Bhawarkua_TestNG.GroupsTestng"/>
+        <method signature="GroupsTestng.testcase2()[pri:0, instance:Bhawarkua_TestNG.GroupsTestng@fba92d3]" name="testcase2" class="Bhawarkua_TestNG.GroupsTestng"/>
+        <method signature="GroupsTestng.testcase3()[pri:0, instance:Bhawarkua_TestNG.GroupsTestng@fba92d3]" name="testcase3" class="Bhawarkua_TestNG.GroupsTestng"/>
+        <method signature="GroupsTestng.testcase4()[pri:0, instance:Bhawarkua_TestNG.GroupsTestng@fba92d3]" name="testcase4" class="Bhawarkua_TestNG.GroupsTestng"/>
+        <method signature="GroupsTestng.testcase5()[pri:0, instance:Bhawarkua_TestNG.GroupsTestng@fba92d3]" name="testcase5" class="Bhawarkua_TestNG.GroupsTestng"/>
+      </group> <!-- CompletedClassLavalTest -->
+    </groups>
+    <test started-at="2024-06-04T12:34:59 IST" name="Test" finished-at="2024-06-04T12:34:59 IST" duration-ms="82">
+      <class name="Bhawarkua_TestNG.GroupsTestng">
+        <test-method signature="testcase1()[pri:0, instance:Bhawarkua_TestNG.GroupsTestng@fba92d3]" started-at="2024-06-04T12:34:59 IST" name="testcase1" finished-at="2024-06-04T12:34:59 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testcase1 -->
+        <test-method signature="testcase2()[pri:0, instance:Bhawarkua_TestNG.GroupsTestng@fba92d3]" started-at="2024-06-04T12:34:59 IST" name="testcase2" finished-at="2024-06-04T12:34:59 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testcase2 -->
+        <test-method signature="testcase3()[pri:0, instance:Bhawarkua_TestNG.GroupsTestng@fba92d3]" started-at="2024-06-04T12:34:59 IST" name="testcase3" finished-at="2024-06-04T12:34:59 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testcase3 -->
+        <test-method signature="testcase4()[pri:0, instance:Bhawarkua_TestNG.GroupsTestng@fba92d3]" started-at="2024-06-04T12:34:59 IST" name="testcase4" finished-at="2024-06-04T12:34:59 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testcase4 -->
+        <test-method signature="testcase5()[pri:0, instance:Bhawarkua_TestNG.GroupsTestng@fba92d3]" started-at="2024-06-04T12:34:59 IST" name="testcase5" finished-at="2024-06-04T12:34:59 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testcase5 -->
+      </class> <!-- Bhawarkua_TestNG.GroupsTestng -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

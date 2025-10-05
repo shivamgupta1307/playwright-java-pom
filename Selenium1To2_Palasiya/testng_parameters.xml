@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Parameters_Suite">
+  <test  name="Parameters_Test">
+	  
+	  
+	 <!--  <parameter name="url" value="https://testing.eroomrent.in/ownerlogin.php"/>-->
+	   <parameter name="email" value="shivamgupta1307@gmail"/>
+	    <parameter name="password" value="Shiva$789"/>
+	  
+	  <classes>
+		  
+		  <class name="ConvertTo_XML_TestNG_Class.Parameters_Class"/>
+	  </classes>
+	  
+	  
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

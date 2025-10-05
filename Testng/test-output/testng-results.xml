@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="12" passed="12" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-03-04T17:22:52 IST" name="Default suite" finished-at="2024-03-04T17:22:53 IST" duration-ms="106">
+    <groups>
+    </groups>
+    <test started-at="2024-03-04T17:22:52 IST" name="Default test" finished-at="2024-03-04T17:22:53 IST" duration-ms="106">
+      <class name="TestNGFramWork.Callmulttiple">
+        <test-method signature="lauchUrl(java.lang.String,int,java.lang.String,int)[pri:1, instance:TestNGFramWork.Callmulttiple@7e5afaa6]" started-at="2024-03-04T17:22:53 IST" name="lauchUrl" data-provider="getData" finished-at="2024-03-04T17:22:53 IST" duration-ms="19" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Username1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[101]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[shivamgupta@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[9893125]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lauchUrl -->
+        <test-method signature="lauchUrl(java.lang.String,int,java.lang.String,int)[pri:1, instance:TestNGFramWork.Callmulttiple@7e5afaa6]" started-at="2024-03-04T17:22:53 IST" name="lauchUrl" data-provider="getData" finished-at="2024-03-04T17:22:53 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Username2]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[102]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[shivamgupta@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[9893125]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lauchUrl -->
+        <test-method signature="lauchUrl(java.lang.String,int,java.lang.String,int)[pri:1, instance:TestNGFramWork.Callmulttiple@7e5afaa6]" started-at="2024-03-04T17:22:53 IST" name="lauchUrl" data-provider="getData" finished-at="2024-03-04T17:22:53 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Username3]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[103]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[shivamgupta@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[9893125]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lauchUrl -->
+        <test-method signature="lauchUrl1(java.lang.String,int,java.lang.String,int)[pri:2, instance:TestNGFramWork.Callmulttiple@7e5afaa6]" started-at="2024-03-04T17:22:53 IST" name="lauchUrl1" data-provider="getData" finished-at="2024-03-04T17:22:53 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Username1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[101]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[shivamgupta@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[9893125]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lauchUrl1 -->
+        <test-method signature="lauchUrl1(java.lang.String,int,java.lang.String,int)[pri:2, instance:TestNGFramWork.Callmulttiple@7e5afaa6]" started-at="2024-03-04T17:22:53 IST" name="lauchUrl1" data-provider="getData" finished-at="2024-03-04T17:22:53 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Username2]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[102]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[shivamgupta@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[9893125]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lauchUrl1 -->
+        <test-method signature="lauchUrl1(java.lang.String,int,java.lang.String,int)[pri:2, instance:TestNGFramWork.Callmulttiple@7e5afaa6]" started-at="2024-03-04T17:22:53 IST" name="lauchUrl1" data-provider="getData" finished-at="2024-03-04T17:22:53 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Username3]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[103]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[shivamgupta@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[9893125]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lauchUrl1 -->
+        <test-method signature="lauchUrl2(java.lang.String,int,java.lang.String,int)[pri:3, instance:TestNGFramWork.Callmulttiple@7e5afaa6]" started-at="2024-03-04T17:22:53 IST" name="lauchUrl2" data-provider="getData" finished-at="2024-03-04T17:22:53 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Username1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[101]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[shivamgupta@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[9893125]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lauchUrl2 -->
+        <test-method signature="lauchUrl2(java.lang.String,int,java.lang.String,int)[pri:3, instance:TestNGFramWork.Callmulttiple@7e5afaa6]" started-at="2024-03-04T17:22:53 IST" name="lauchUrl2" data-provider="getData" finished-at="2024-03-04T17:22:53 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Username2]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[102]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[shivamgupta@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[9893125]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lauchUrl2 -->
+        <test-method signature="lauchUrl2(java.lang.String,int,java.lang.String,int)[pri:3, instance:TestNGFramWork.Callmulttiple@7e5afaa6]" started-at="2024-03-04T17:22:53 IST" name="lauchUrl2" data-provider="getData" finished-at="2024-03-04T17:22:53 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Username3]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[103]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[shivamgupta@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[9893125]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lauchUrl2 -->
+        <test-method signature="lauchUrl3(java.lang.String,int,java.lang.String,int)[pri:4, instance:TestNGFramWork.Callmulttiple@7e5afaa6]" started-at="2024-03-04T17:22:53 IST" name="lauchUrl3" data-provider="getData" finished-at="2024-03-04T17:22:53 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Username1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[101]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[shivamgupta@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[9893125]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lauchUrl3 -->
+        <test-method signature="lauchUrl3(java.lang.String,int,java.lang.String,int)[pri:4, instance:TestNGFramWork.Callmulttiple@7e5afaa6]" started-at="2024-03-04T17:22:53 IST" name="lauchUrl3" data-provider="getData" finished-at="2024-03-04T17:22:53 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Username2]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[102]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[shivamgupta@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[9893125]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lauchUrl3 -->
+        <test-method signature="lauchUrl3(java.lang.String,int,java.lang.String,int)[pri:4, instance:TestNGFramWork.Callmulttiple@7e5afaa6]" started-at="2024-03-04T17:22:53 IST" name="lauchUrl3" data-provider="getData" finished-at="2024-03-04T17:22:53 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Username3]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[103]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[shivamgupta@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[9893125]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lauchUrl3 -->
+      </class> <!-- TestNGFramWork.Callmulttiple -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

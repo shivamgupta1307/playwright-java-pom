@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Include_exclude_Suite">
+	<test name="Include_exclude_Test">
+		<classes>
+			<class name="TestNG_XML.Test_URL">
+				<methods>
+					<include name="accessurl" />
+					<exclude name="validaccessurl" />
+				</methods>
+			</class>
+			<class name="TestNG_XML.Test_HOME">
+				<methods>
+					<exclude name="homepage" />
+					<include name="validaccesshome" />
+				</methods>
+			</class>
+			<class name="TestNG_XML.Test_LOGIN_PAGE">
+				<methods>
+					<exclude name="loginpage" />
+					<include name="validloginpage" />
+				</methods>
+			</class>
+			<class name="TestNG_XML.Test_Logout">
+				<methods>
+					<include name="logoutpage" />
+					<include name="validlogoutpage" />
+				</methods>
+			</class>
+		</classes>
+	</test> <!-- Test -->
+</suite> <!-- Suite -->

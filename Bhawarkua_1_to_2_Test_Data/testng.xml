@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+		
+		<class name="TestNG_XML_File.Test_URL">
+		
+		<methods>
+			<include name="launchURL"/>
+			<include name="validURL"/>
+			
+		</methods>
+    
+    </class>
+      <class name="TestNG_XML_File.Test_Login">
+      
+      <methods>
+			<include name="loginpage"/>
+			<include name="validloginpge"/>
+			
+		</methods>
+      
+      </class>
+      
+      
+      <class name="TestNG_XML_File.Test_Homepage">
+		  <methods>
+			<include name="homepage"/>
+			<include name="validHomepage"/>
+			
+		</methods>
+		  
+		  </class>
+      
+      <class name="TestNG_XML_File.Test_logout">
+		  
+		  <methods>
+			<include name="logoutbtn"/>
+			<include name="validclicklogout"/>
+			
+		</methods>
+		</class>
+		  </classes>
+		  
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-09-06T12:54:42 IST" name="Group_in_Suite" finished-at="2024-09-06T12:54:42 IST" duration-ms="87">
+    <groups>
+      <group name="windows.regression">
+        <method signature="Groups_IN_testng.groupTesting5()[pri:0, instance:TestNG_XML_File.Groups_IN_testng@fba92d3]" name="groupTesting5" class="TestNG_XML_File.Groups_IN_testng"/>
+      </group> <!-- windows.regression -->
+      <group name="ComplitedGroups">
+        <method signature="Groups_IN_testng.groupTesting1()[pri:0, instance:TestNG_XML_File.Groups_IN_testng@fba92d3]" name="groupTesting1" class="TestNG_XML_File.Groups_IN_testng"/>
+        <method signature="Groups_IN_testng.groupTesting2()[pri:0, instance:TestNG_XML_File.Groups_IN_testng@fba92d3]" name="groupTesting2" class="TestNG_XML_File.Groups_IN_testng"/>
+        <method signature="Groups_IN_testng.groupTesting3()[pri:0, instance:TestNG_XML_File.Groups_IN_testng@fba92d3]" name="groupTesting3" class="TestNG_XML_File.Groups_IN_testng"/>
+        <method signature="Groups_IN_testng.groupTesting4()[pri:0, instance:TestNG_XML_File.Groups_IN_testng@fba92d3]" name="groupTesting4" class="TestNG_XML_File.Groups_IN_testng"/>
+        <method signature="Groups_IN_testng.groupTesting5()[pri:0, instance:TestNG_XML_File.Groups_IN_testng@fba92d3]" name="groupTesting5" class="TestNG_XML_File.Groups_IN_testng"/>
+      </group> <!-- ComplitedGroups -->
+      <group name="regression">
+        <method signature="Groups_IN_testng.groupTesting3()[pri:0, instance:TestNG_XML_File.Groups_IN_testng@fba92d3]" name="groupTesting3" class="TestNG_XML_File.Groups_IN_testng"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="Groups_IN_testng.groupTesting1()[pri:0, instance:TestNG_XML_File.Groups_IN_testng@fba92d3]" name="groupTesting1" class="TestNG_XML_File.Groups_IN_testng"/>
+        <method signature="Groups_IN_testng.groupTesting2()[pri:0, instance:TestNG_XML_File.Groups_IN_testng@fba92d3]" name="groupTesting2" class="TestNG_XML_File.Groups_IN_testng"/>
+        <method signature="Groups_IN_testng.groupTesting3()[pri:0, instance:TestNG_XML_File.Groups_IN_testng@fba92d3]" name="groupTesting3" class="TestNG_XML_File.Groups_IN_testng"/>
+      </group> <!-- smoke -->
+      <group name="sanity">
+        <method signature="Groups_IN_testng.groupTesting2()[pri:0, instance:TestNG_XML_File.Groups_IN_testng@fba92d3]" name="groupTesting2" class="TestNG_XML_File.Groups_IN_testng"/>
+        <method signature="Groups_IN_testng.groupTesting3()[pri:0, instance:TestNG_XML_File.Groups_IN_testng@fba92d3]" name="groupTesting3" class="TestNG_XML_File.Groups_IN_testng"/>
+        <method signature="Groups_IN_testng.groupTesting4()[pri:0, instance:TestNG_XML_File.Groups_IN_testng@fba92d3]" name="groupTesting4" class="TestNG_XML_File.Groups_IN_testng"/>
+      </group> <!-- sanity -->
+    </groups>
+    <test started-at="2024-09-06T12:54:42 IST" name="Group_in_Test" finished-at="2024-09-06T12:54:42 IST" duration-ms="87">
+      <class name="TestNG_XML_File.Groups_IN_testng">
+        <test-method signature="groupTesting1()[pri:0, instance:TestNG_XML_File.Groups_IN_testng@fba92d3]" started-at="2024-09-06T12:54:42 IST" name="groupTesting1" finished-at="2024-09-06T12:54:42 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- groupTesting1 -->
+        <test-method signature="groupTesting2()[pri:0, instance:TestNG_XML_File.Groups_IN_testng@fba92d3]" started-at="2024-09-06T12:54:42 IST" name="groupTesting2" finished-at="2024-09-06T12:54:42 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- groupTesting2 -->
+        <test-method signature="groupTesting3()[pri:0, instance:TestNG_XML_File.Groups_IN_testng@fba92d3]" started-at="2024-09-06T12:54:42 IST" name="groupTesting3" finished-at="2024-09-06T12:54:42 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- groupTesting3 -->
+        <test-method signature="groupTesting4()[pri:0, instance:TestNG_XML_File.Groups_IN_testng@fba92d3]" started-at="2024-09-06T12:54:42 IST" name="groupTesting4" finished-at="2024-09-06T12:54:42 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- groupTesting4 -->
+        <test-method signature="groupTesting5()[pri:0, instance:TestNG_XML_File.Groups_IN_testng@fba92d3]" started-at="2024-09-06T12:54:42 IST" name="groupTesting5" finished-at="2024-09-06T12:54:42 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- groupTesting5 -->
+      </class> <!-- TestNG_XML_File.Groups_IN_testng -->
+    </test> <!-- Group_in_Test -->
+  </suite> <!-- Group_in_Suite -->
+</testng-results>

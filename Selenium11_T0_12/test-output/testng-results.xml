@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-05-10T11:41:10 IST" name="GroupTest_Suite" finished-at="2024-05-10T11:41:10 IST" duration-ms="91">
+    <groups>
+      <group name="regrassion">
+        <method signature="GroupInTestNG.testcase3()[pri:0, instance:TestNG_XML.GroupInTestNG@fba92d3]" name="testcase3" class="TestNG_XML.GroupInTestNG"/>
+      </group> <!-- regrassion -->
+      <group name="window.regrassion">
+        <method signature="GroupInTestNG.testcase5()[pri:0, instance:TestNG_XML.GroupInTestNG@fba92d3]" name="testcase5" class="TestNG_XML.GroupInTestNG"/>
+      </group> <!-- window.regrassion -->
+      <group name="smoke">
+        <method signature="GroupInTestNG.testcase1()[pri:0, instance:TestNG_XML.GroupInTestNG@fba92d3]" name="testcase1" class="TestNG_XML.GroupInTestNG"/>
+        <method signature="GroupInTestNG.testcase2()[pri:0, instance:TestNG_XML.GroupInTestNG@fba92d3]" name="testcase2" class="TestNG_XML.GroupInTestNG"/>
+        <method signature="GroupInTestNG.testcase3()[pri:0, instance:TestNG_XML.GroupInTestNG@fba92d3]" name="testcase3" class="TestNG_XML.GroupInTestNG"/>
+      </group> <!-- smoke -->
+      <group name="sanity">
+        <method signature="GroupInTestNG.testcase2()[pri:0, instance:TestNG_XML.GroupInTestNG@fba92d3]" name="testcase2" class="TestNG_XML.GroupInTestNG"/>
+        <method signature="GroupInTestNG.testcase3()[pri:0, instance:TestNG_XML.GroupInTestNG@fba92d3]" name="testcase3" class="TestNG_XML.GroupInTestNG"/>
+        <method signature="GroupInTestNG.testcase4()[pri:0, instance:TestNG_XML.GroupInTestNG@fba92d3]" name="testcase4" class="TestNG_XML.GroupInTestNG"/>
+      </group> <!-- sanity -->
+      <group name="Testdata">
+        <method signature="GroupInTestNG.testcase1()[pri:0, instance:TestNG_XML.GroupInTestNG@fba92d3]" name="testcase1" class="TestNG_XML.GroupInTestNG"/>
+        <method signature="GroupInTestNG.testcase2()[pri:0, instance:TestNG_XML.GroupInTestNG@fba92d3]" name="testcase2" class="TestNG_XML.GroupInTestNG"/>
+        <method signature="GroupInTestNG.testcase3()[pri:0, instance:TestNG_XML.GroupInTestNG@fba92d3]" name="testcase3" class="TestNG_XML.GroupInTestNG"/>
+        <method signature="GroupInTestNG.testcase4()[pri:0, instance:TestNG_XML.GroupInTestNG@fba92d3]" name="testcase4" class="TestNG_XML.GroupInTestNG"/>
+        <method signature="GroupInTestNG.testcase5()[pri:0, instance:TestNG_XML.GroupInTestNG@fba92d3]" name="testcase5" class="TestNG_XML.GroupInTestNG"/>
+      </group> <!-- Testdata -->
+    </groups>
+    <test started-at="2024-05-10T11:41:10 IST" name="GroupTest_Test" finished-at="2024-05-10T11:41:10 IST" duration-ms="91">
+      <class name="TestNG_XML.GroupInTestNG">
+        <test-method signature="testcase1()[pri:0, instance:TestNG_XML.GroupInTestNG@fba92d3]" started-at="2024-05-10T11:41:10 IST" name="testcase1" finished-at="2024-05-10T11:41:10 IST" duration-ms="17" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testcase1 -->
+        <test-method signature="testcase2()[pri:0, instance:TestNG_XML.GroupInTestNG@fba92d3]" started-at="2024-05-10T11:41:10 IST" name="testcase2" finished-at="2024-05-10T11:41:10 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testcase2 -->
+        <test-method signature="testcase3()[pri:0, instance:TestNG_XML.GroupInTestNG@fba92d3]" started-at="2024-05-10T11:41:10 IST" name="testcase3" finished-at="2024-05-10T11:41:10 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testcase3 -->
+        <test-method signature="testcase4()[pri:0, instance:TestNG_XML.GroupInTestNG@fba92d3]" started-at="2024-05-10T11:41:10 IST" name="testcase4" finished-at="2024-05-10T11:41:10 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testcase4 -->
+        <test-method signature="testcase5()[pri:0, instance:TestNG_XML.GroupInTestNG@fba92d3]" started-at="2024-05-10T11:41:10 IST" name="testcase5" finished-at="2024-05-10T11:41:10 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testcase5 -->
+      </class> <!-- TestNG_XML.GroupInTestNG -->
+    </test> <!-- GroupTest_Test -->
+  </suite> <!-- GroupTest_Suite -->
+</testng-results>
